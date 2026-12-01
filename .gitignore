@@ -1,0 +1,17 @@
+# build output
+build/
+# Python caches
+__pycache__/
+*.pyc
+# input graphs and orders (see scripts/env.sh)
+data/
+*.order
+# experiment output: logs, tables, figures, orders
+results/
+# internal notes, not published
+docs/
+# editor and OS files
+*.swp
+*~
+.vscode/
+.DS_Store

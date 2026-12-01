@@ -1,0 +1,4 @@
+# Google C++ style:  clang-format -i src/*.cc src/*/*.cc src/*/*.h tools/*.cc tools/*.h
+BasedOnStyle: Google
+DerivePointerAlignment: false
+InsertBraces: true
